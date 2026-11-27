@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Executive Account &amp; AI GTM Deal Brief Copilot — Shrey Deepum</title>
+  <meta name="description" content="Free interactive C-suite deal-prep copilot by Shrey Deepum. Turn public company signals into a 1-page executive brief with AED/USD ROI scenarios, discovery questions, objection handling, and a 30-60-90 day plan." />
+  <meta name="author" content="Shrey Deepum" />
+  <meta name="robots" content="index, follow, max-snippet:-1" />
+  <link rel="canonical" href="https://shreydeepum.github.io/exec-deal-brief-copilot/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Executive Account &amp; AI GTM Deal Brief Copilot — Shrey Deepum" />
+  <meta property="og:description" content="Generate a 1-page C-suite commercial pitch brief from public company signals with Conservative/Base/Stretch AED &amp; USD ROI cases and objection matrices." />
+  <meta property="og:url" content="https://shreydeepum.github.io/exec-deal-brief-copilot/" />
+  <meta property="og:image" content="https://shreydeepum.github.io/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Executive Account &amp; AI GTM Deal Brief Copilot — Shrey Deepum" />
+  <meta name="twitter:description" content="Zero-dependency commercial AI GTM briefing copilot built by Shrey Deepum." />
+  <meta name="twitter:image" content="https://shreydeepum.github.io/og-card.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Executive Account & AI GTM Deal Brief Copilot",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web Browser",
+        "url": "https://shreydeepum.github.io/exec-deal-brief-copilot/",
+        "codeRepository": "https://github.com/shreydeepum/exec-deal-brief-copilot",
+        "description": "Structured commercial intelligence copilot turning public company signals into a 1-page C-suite deal brief with Conservative/Base/Stretch AED and USD ROI models, persona-tailored discovery questions, objection handling, and 30-60-90 day rollout plans.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": {
+          "@type": "Person",
+          "@id": "https://shreydeepum.github.io/#person",
+          "name": "Shrey Deepum",
+          "url": "https://shreydeepum.github.io/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What belongs in a 1-page C-suite enterprise deal brief?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An effective 1-page executive deal brief combines five blocks: verified public company priorities, a buyer-persona commercial thesis, a Conservative/Base/Stretch Year-1 ROI and payback range, five sharp discovery questions, and an objection-handling matrix paired with a 30-60-90 day pilot plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do enterprise GTM teams adapt AI deal-prep briefs for MENA and GCC buyers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Presenting Year-1 value hypotheses in both AED and USD, anchoring pilots around seasonal peaks such as Ramadan and Q4, and proactively addressing UAE/KSA data residency and incrementality proof shortens executive alignment cycles."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --panel: #ffffff;
+      --panel-2: #f2f0ea;
+      --border: #e2dfd7;
+      --text: #111827;
+      --muted: #52525b;
+      --accent: #1e3a5f;
+      --accent-2: #c2410c;
+      --green: #047857;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 20px 56px; }
+    header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px;
+      border-bottom: 1.5px solid var(--border); padding-bottom: 18px; margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--accent-2); background: #fff1eb; border: 1px solid #fed7aa;
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 8px;
+    }
+    h1 { margin: 0; font-size: 27px; letter-spacing: -0.025em; color: var(--text); }
+    .sub { margin: 6px 0 0; color: var(--muted); font-size: 14px; max-width: 680px; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    button, input, select, textarea { font: inherit; border-radius: 8px; }
+    .btn {
+      padding: 9px 14px; font-size: 13px; font-weight: 600; cursor: pointer;
+      border: 1px solid var(--border); background: var(--panel); color: var(--text);
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary {
+      background: var(--accent); border-color: var(--accent); color: #ffffff;
+    }
+    .btn-primary:hover { background: #162c49; color: #ffffff; }
+    .presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .chip {
+      padding: 7px 13px; font-size: 12.5px; font-weight: 600; border-radius: 999px; cursor: pointer;
+      border: 1px solid var(--border); background: var(--panel); color: var(--muted);
+    }
+    .chip:hover { border-color: var(--accent); color: var(--text); }
+    .chip.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    .grid { display: grid; grid-template-columns: 360px 1fr; gap: 20px; align-items: start; }
+    @media (max-width: 960px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px 22px; box-shadow: 0 2px 10px rgba(17, 24, 39, 0.04);
+    }
+    .card h2 {
+      margin: 0 0 12px; font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted);
+    }
+    label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin: 10px 0 4px; }
+    input[type="text"], input[type="number"], select, textarea {
+      width: 100%; padding: 9px 11px; font-size: 13px; color: var(--text);
+      background: #ffffff; border: 1px solid #d6d3cb;
+    }
+    input:focus, select:focus, textarea:focus { outline: 2px solid rgba(30, 58, 95, 0.18); border-color: var(--accent); }
+    textarea { min-height: 98px; resize: vertical; }
+    .brief-header {
+      border-bottom: 1.5px solid var(--border); padding-bottom: 12px; margin-bottom: 14px;
+    }
+    .brief-title { margin: 0; font-size: 22px; color: var(--text); }
+    .brief-meta { font-size: 12.5px; color: var(--accent); margin-top: 4px; font-weight: 600; }
+    .thesis {
+      background: #fff7ed; border: 1px solid #fed7aa; border-left: 4px solid var(--accent-2);
+      padding: 11px 14px; border-radius: 6px; font-size: 13.5px; margin: 12px 0 16px; color: var(--text);
+    }
+    .roi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 10px 0 16px; }
+    @media (max-width: 640px) { .roi-grid { grid-template-columns: 1fr; } }
+    .roi-card {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+    }
+    .roi-card.highlight { border-color: #a7f3d0; background: #ecfdf5; }
+    .roi-case { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 700; }
+    .roi-big { font-size: 20px; font-weight: 800; margin-top: 4px; color: var(--green); }
+    .roi-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    h3 { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin: 18px 0 8px; }
+    ul, ol { margin: 4px 0 0 18px; padding: 0; font-size: 13.5px; color: var(--text); }
+    li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 6px; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+    .rollout { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 8px; }
+    @media (max-width: 720px) { .rollout { grid-template-columns: 1fr; } }
+    .phase {
+      background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px; padding: 11px 12px; font-size: 12.5px;
+    }
+    .phase strong { display: block; color: var(--accent); margin-bottom: 4px; font-size: 12px; }
+    .toast {
+      position: fixed; bottom: 20px; right: 20px; background: #111827; color: #ffffff;
+      font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 8px; display: none;
+      box-shadow: 0 10px 25px rgba(17, 24, 39, 0.25);
+    }
+    footer {
+      margin-top: 26px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 14px;
+    }
+    @media print {
+      body { background: #fff; color: #111; }
+      .no-print { display: none !important; }
+      .grid { grid-template-columns: 1fr; }
+      .card, .roi-card, .phase { background: #fff; border-color: #cbd5e1; color: #111; }
+      .thesis { background: #f8fafc; color: #111; }
+      h3, .brief-meta, .phase strong { color: #1d4ed8; }
+      .roi-big { color: #047857; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <span class="badge">AI Go-To-Market Commercial Copilot</span>
+        <h1>Executive Account &amp; Deal Brief Copilot</h1>
+        <p class="sub">
+          Turns raw public company signals into a structured 1-page C-suite brief with quantified AED/USD ROI scenarios,
+          persona-tailored discovery questions, objection handling, and a 30-60-90 day rollout plan.
+        </p>
+      </div>
+      <div class="actions no-print">
+        <button class="btn" id="copyMdBtn">Copy Markdown Brief</button>
+        <button class="btn btn-primary" onclick="window.print()">Print 1-Pager PDF</button>
+      </div>
+    </header>
+
+    <div class="presets no-print" id="presetBar"></div>
+
+    <div class="grid">
+      <section class="card no-print">
+        <h2>Account &amp; Deal Inputs</h2>
+        <label for="accountInput">Target Account / Organization</label>
+        <input id="accountInput" type="text" />
+
+        <label for="personaSelect">Executive Buyer Persona</label>
+        <select id="personaSelect">
+          <option value="VP Commercial">VP Commercial / Partnerships</option>
+          <option value="Chief Digital Officer">Chief Digital Officer (CDO)</option>
+          <option value="CMO">Chief Marketing Officer (CMO)</option>
+          <option value="CIO">Chief Information Officer (CIO)</option>
+        </select>
+
+        <label for="motionSelect">Commercial Motion</label>
+        <select id="motionSelect">
+          <option value="retail_media">Retail Media &amp; Commerce Monetization</option>
+          <option value="applied_ai_gtm">Applied AI &amp; Agentic Workflows</option>
+          <option value="creator_video_monetization">Video, Creator &amp; Full-Funnel Ads</option>
+          <option value="cloud_data_platform">Cloud, Data &amp; Analytics Modernization</option>
+        </select>
+
+        <label for="dealInput">Target Annual Investment (USD)</label>
+        <input id="dealInput" type="number" min="50000" step="50000" value="1200000" />
+
+        <label for="signalsInput">Public Earnings / News Signals (semicolon or period separated)</label>
+        <textarea id="signalsInput"></textarea>
+
+        <button class="btn btn-primary" id="generateBtn" style="width:100%; margin-top:12px;">
+          Refresh 1-Page Executive Brief
+        </button>
+      </section>
+
+      <section class="card" id="briefOutput"></section>
+    </div>
+
+    <section class="card no-print" style="margin-top:24px;" aria-label="Commercial Briefing Framework and FAQ">
+      <h2>How Enterprise GTM &amp; Partnerships Teams Use 1-Page Executive Deal Briefs</h2>
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:18px; font-size:13.5px; color:var(--muted);">
+        <div>
+          <h3 style="margin:0 0 6px; font-size:14px; color:var(--text); text-transform:none; letter-spacing:0;">Why Structured Briefs Outperform 40-Slide Decks</h3>
+          <p style="margin:0;">C-suite sponsors (VP Commercial, CMO, CDO, CIO) rarely lack product feature lists — they lack a crisp, defensible economic hypothesis tied to their current fiscal priorities. Condensing public earnings signals, payback windows, and objection responses onto one scannable page accelerates executive Joint Business Plans (JBPs) and pilot approvals.</p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 6px; font-size:14px; color:var(--text); text-transform:none; letter-spacing:0;">Conservative, Base &amp; Stretch Value Framing</h3>
+          <p style="margin:0;">Single-point ROI promises trigger immediate CFO skepticism. Presenting a three-case ROI band in both USD and AED alongside months-to-payback lets commercial leaders anchor negotiations on the Conservative floor while aligning stretch upside to joint execution milestones.</p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 6px; font-size:14px; color:var(--text); text-transform:none; letter-spacing:0;">30-60-90 Day De-Risking</h3>
+          <p style="margin:0;">Every brief closes with a bounded 90-day land-and-expand structure: Day 1–30 KPI &amp; governance lock, Day 31–60 incrementality-verified pilot readout, and Day 61–90 annual multi-market conversion. Read the companion <a href="https://shreydeepum.github.io/writing/executive-deal-brief-ai-gtm/" style="color:var(--accent);font-weight:600;">90-Second C-Suite Deal Brief Playbook</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer style="margin-top:24px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px;">
+      <div>
+        Built by <a href="https://shreydeepum.github.io/" style="color:var(--accent);font-weight:600;">Shrey Deepum</a> · Zero-dependency commercial GTM briefing prototype running 100% client-side with zero PII or external tracking.
+      </div>
+      <div>
+        <a href="https://shreydeepum.github.io/" style="color:var(--accent);font-weight:600;">Home</a> ·
+        <a href="https://shreydeepum.github.io/retail-media-roi-simulator/" style="color:var(--accent);font-weight:600;">Retail Media Simulator</a> ·
+        <a href="https://shreydeepum.github.io/operator-tools/" style="color:var(--accent);font-weight:600;">Operator Tools</a> ·
+        <a href="https://github.com/shreydeepum/exec-deal-brief-copilot" style="color:var(--accent);font-weight:600;">GitHub</a>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">Copied Executive Deal Brief (Markdown)</div>
+
+  <script>
+    const AED_PER_USD = 3.6725;
+    const PRESETS = {
+      omnichannel_retail: {
+        label: "GCC Omnichannel Retailer (Retail Media)",
+        account: "GCC Omnichannel Retail Group",
+        persona: "VP Commercial",
+        motion: "retail_media",
+        dealUsd: 1200000,
+        signals: "Scaling grocery and hypermarket e-commerce across UAE and KSA; launching high-margin retail media inventory across app and in-store screens; seeking incrementality measurement to unlock CPG joint business plans.",
+      },
+      aviation_hospitality: {
+        label: "MENA Aviation & Hospitality (Applied AI)",
+        account: "MENA Flagship Aviation & Hospitality Group",
+        persona: "Chief Digital Officer",
+        motion: "applied_ai_gtm",
+        dealUsd: 1800000,
+        signals: "Investing in multilingual Arabic/English AI concierges for booking and disruption recovery; focused on lifting direct ancillary revenue and cutting contact-center handling time; strict UAE data residency and governance requirements.",
+      },
+      quick_commerce: {
+        label: "Quick-Commerce Platform (Creator & Video)",
+        account: "Regional Quick-Commerce & Delivery Platform",
+        persona: "CMO",
+        motion: "creator_video_monetization",
+        dealUsd: 950000,
+        signals: "Defending category share ahead of Ramadan and summer travel peaks; expanding creator-led short-form video partnerships and merchant ad packages; pressure from board to prove incremental order lift over organic cannibalization.",
+      },
+    };
+
+    const PLAYBOOKS = {
+      retail_media: {
+        label: "Retail Media & Commerce Monetization",
+        mult: [2.2, 3.6, 5.1], payback: [7, 4, 3],
+        headline: "Turn first-party shopper demand into high-margin, incrementality-verified media revenue.",
+        discovery: [
+          "What share of vendor trade-marketing budget is still locked in offline end-caps vs. measurable digital retail media?",
+          "How are CPG partners challenging you on incremental ROAS versus cannibalizing organic repeat orders?",
+          "Where is the biggest operational bottleneck today: ad inventory yield, sales packaging, or self-serve adoption?",
+          "Which top 20 supplier accounts could anchor multi-quarter Joint Business Plans (JBPs) over the next 6 months?",
+          "What first-party data clean-room and governance standards must be met before scaling offsite audience extensions?",
+        ],
+        objections: [
+          ["CPG suppliers argue onsite ads just tax organic demand.", "Run a 4-week geo/SKU holdout test on 2 hero categories to prove true incremental lift before locking annual JBPs."],
+          ["Our commercial team is stretched thin managing custom campaigns.", "Standardize 3 repeatable packages and automate reporting briefs so account leads focus on executive renewals."],
+          ["We need margin fast, not a 12-month platform rebuild.", "Start with a 60-day commercial pilot on existing top-traffic surfaces and self-fund Phase 2 from pilot margin."],
+        ],
+      },
+      applied_ai_gtm: {
+        label: "Applied AI & Agentic Workflow Transformation",
+        mult: [2.5, 4.2, 6.4], payback: [6, 4, 2],
+        headline: "Move from isolated AI pilots to governed, revenue-linked production workflows in 90 days.",
+        discovery: [
+          "Which 2 high-volume customer or commercial workflows carry the highest manual cost or conversion drop-off today?",
+          "What prevented earlier GenAI proofs-of-concept from graduating into production SLA ownership?",
+          "How strict are your regional data-residency, Arabic/English dialect accuracy, and human-in-the-loop QA bars?",
+          "Who owns the P&L benefit when handling time drops or conversion lifts: Digital, Ops, or Commercial?",
+          "What proof points does your executive committee need at Day 60 to greenlight full multi-market rollout?",
+        ],
+        objections: [
+          ["We've seen too many AI demos fail in production.", "Anchor on one bounded workflow with an automated QA rubric and human-in-the-loop escalation before expanding."],
+          ["Data residency and brand-safety risk are non-negotiable.", "Deploy with regional inference residency, zero training retention, and auditable quality gates from Day 1."],
+          ["Change management across frontline teams is slow.", "Co-design the workflow with 10 frontline champions in Weeks 1-3 so adoption pulls organically."],
+        ],
+      },
+      creator_video_monetization: {
+        label: "Video, Creator & Full-Funnel Ads Growth",
+        mult: [2.0, 3.3, 4.8], payback: [6, 4, 3],
+        headline: "Bridge creator storytelling and performance measurement to capture net-new demand at scale.",
+        discovery: [
+          "How are you connecting upper-funnel video and creator spend to downstream app installs or store revenue?",
+          "Where does creator execution break down most: discovery, approval velocity, or paid amplification?",
+          "How early do your teams lock peak-season (Ramadan / Q4) creative and inventory commitments?",
+          "What share of current media spend is hitting diminishing returns in bottom-funnel search?",
+          "If a 6-week sprint proves net-new customer acquisition, what budget tier opens up next quarter?",
+        ],
+        objections: [
+          ["Video and creator campaigns look weaker on last-click ROAS.", "Pair last-click dashboards with incremental reach and new-to-brand lift so finance sees net-new customer value."],
+          ["Creator workflows take too much manual coordination.", "Use pre-vetted creator tiers and modular brief templates to cut launch lead time by 25-40%."],
+          ["Peak-season CPM inflation hurts unit economics.", "Lock hybrid creator + always-on performance inventory 6 weeks ahead of peak to smooth effective CPM."],
+        ],
+      },
+      cloud_data_platform: {
+        label: "Cloud, Data & Commercial Analytics Modernization",
+        mult: [2.1, 3.5, 5.2], payback: [8, 5, 3],
+        headline: "Unify fragmented customer and revenue data into real-time commercial decision infrastructure.",
+        discovery: [
+          "How many days does it take leadership to get a unified cross-channel revenue and margin view?",
+          "Which legacy data silos block real-time personalization or automated demand forecasting?",
+          "How are you balancing sovereign/regional cloud compliance with speed of AI deployment?",
+          "What annual infrastructure or licensing spend could be consolidated by modernizing the analytics layer?",
+          "Which commercial use case can self-fund the broader migration within 2 quarters?",
+        ],
+        objections: [
+          ["Data migrations drag on for years without business payoff.", "Tie Phase 1 strictly to 1 commercial use case (churn or pricing intelligence) that pays back inside 90 days."],
+          ["Our internal engineering bandwidth is fully booked.", "Use a lightweight sprint model to ship the reference pipeline and hand over clean runbooks."],
+          ["Cloud consumption costs can spiral unpredictably.", "Build FinOps unit-cost telemetry and hard budget guardrails directly into the initial deployment."],
+        ],
+      },
+    };
+
+    const PERSONA_ANGLES = {
+      CMO: "Frame around incremental customer acquisition, brand-to-performance attribution, and defending marketing budget in CFO reviews.",
+      "Chief Digital Officer": "Frame around time-to-production, architectural governance, measurable digital conversion lift, and avoiding pilot purgatory.",
+      "VP Commercial": "Frame around net-new revenue velocity, JBP expansion with flagship accounts, seller productivity, and margin protection.",
+      CIO: "Frame around regional data residency, security/QA guardrails, clean stack integration, and predictable FinOps unit economics.",
+    };
+
+    let activePreset = "omnichannel_retail";
+
+    function fmtM(v, cur) {
+      if (v >= 1e6) return `${cur} ${(v / 1e6).toFixed(2)}M`;
+      return `${cur} ${Math.round(v).toLocaleString()}`;
+    }
+
+    function renderPresets() {
+      const bar = document.getElementById("presetBar");
+      bar.innerHTML = "";
+      Object.entries(PRESETS).forEach(([k, p]) => {
+        const b = document.createElement("button");
+        b.className = "chip" + (k === activePreset ? " active" : "");
+        b.textContent = p.label;
+        b.onclick = () => loadPreset(k);
+        bar.appendChild(b);
+      });
+    }
+
+    function loadPreset(k) {
+      activePreset = k;
+      const p = PRESETS[k];
+      document.getElementById("accountInput").value = p.account;
+      document.getElementById("personaSelect").value = p.persona;
+      document.getElementById("motionSelect").value = p.motion;
+      document.getElementById("dealInput").value = p.dealUsd;
+      document.getElementById("signalsInput").value = p.signals;
+      renderPresets();
+      renderBrief();
+    }
+
+    function renderBrief() {
+      const account = document.getElementById("accountInput").value.trim() || "Target Enterprise Account";
+      const persona = document.getElementById("personaSelect").value;
+      const motion = document.getElementById("motionSelect").value;
+      const dealUsd = Math.max(50000, Number(document.getElementById("dealInput").value) || 1000000);
+      const rawSignals = document.getElementById("signalsInput").value;
+      const themes = rawSignals.split(/[;\n\.]+/).map((s) => s.trim()).filter(Boolean).slice(0, 4);
+      const pb = PLAYBOOKS[motion];
+      const names = ["Conservative", "Base Case", "Stretch"];
+      const scenarios = names.map((name, i) => ({
+        name,
+        mult: pb.mult[i],
+        usd: dealUsd * pb.mult[i],
+        aed: dealUsd * pb.mult[i] * AED_PER_USD,
+        payback: pb.payback[i],
+      }));
+
+      document.getElementById("briefOutput").innerHTML = `
+        <div class="brief-header">
+          <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.09em;color:var(--muted);margin-bottom:4px;">1-Page Executive Deal Brief</div>
+          <h2 class="brief-title" style="text-transform:none;letter-spacing:-0.02em;font-size:22px;color:var(--text);">${account}</h2>
+          <div class="brief-meta">Buyer: ${persona} · Motion: ${pb.label} · Target Deal: ${fmtM(dealUsd, "USD")} (${fmtM(dealUsd * AED_PER_USD, "AED")})</div>
+        </div>
+        <div class="thesis">
+          <strong>Core Commercial Thesis:</strong> ${pb.headline}<br/>
+          <span style="color:var(--muted);font-size:12.5px;"><strong>${persona} Lens:</strong> ${PERSONA_ANGLES[persona]}</span>
+        </div>
+
+        <h3>1. Extracted Public Signals &amp; Strategic Priorities</h3>
+        <ul>${(themes.length ? themes : ["Driving profitable regional expansion while modernizing commercial workflows."]).map((t) => `<li>${t}</li>`).join("")}</ul>
+
+        <h3>2. Year-1 Quantified Value Hypothesis</h3>
+        <div class="roi-grid">
+          ${scenarios.map((s, idx) => `
+            <div class="roi-card ${idx === 1 ? "highlight" : ""}">
+              <div class="roi-case">${s.name} (${s.mult.toFixed(1)}x ROI)</div>
+              <div class="roi-big">${fmtM(s.aed, "AED")}</div>
+              <div class="roi-sub">${fmtM(s.usd, "USD")} · Payback ~${s.payback} mo</div>
+            </div>
+          `).join("")}
+        </div>
+
+        <h3>3. Top 5 C-Suite Discovery Questions</h3>
+        <ol>${pb.discovery.map((q) => `<li>${q}</li>`).join("")}</ol>
+
+        <h3>4. Objection-Handling Matrix</h3>
+        <table>
+          <thead><tr><th style="width:38%;">Likely Executive Pushback</th><th>Commercial Response</th></tr></thead>
+          <tbody>${pb.objections.map(([o, r]) => `<tr><td><strong>${o}</strong></td><td>${r}</td></tr>`).join("")}</tbody>
+        </table>
+
+        <h3>5. 30-60-90 Day Land-and-Expand Plan</h3>
+        <div class="rollout">
+          <div class="phase"><strong>Days 1-30 · Align &amp; Scope</strong>Lock ${persona} sponsor, baseline KPIs, governance sign-off, and 1 bounded hero pilot.</div>
+          <div class="phase"><strong>Days 31-60 · Prove Value</strong>Ship pilot with automated QA &amp; incrementality tracking; run commercial + finance checkpoint.</div>
+          <div class="phase"><strong>Days 61-90 · Scale &amp; JBP</strong>Publish verified ROI readout, codify playbooks, and convert into annual multi-market deal.</div>
+        </div>
+      `;
+
+      window.__briefMd = [
+        `# Executive Deal Brief: ${account}`,
+        `- **Target Buyer:** ${persona} | **Motion:** ${pb.label}`,
+        `- **Target Investment:** ${fmtM(dealUsd, "USD")} (${fmtM(dealUsd * AED_PER_USD, "AED")})`,
+        `- **Core Thesis:** ${pb.headline}`,
+        "",
+        "## Public Signals",
+        ...themes.map((t) => `- ${t}`),
+        "",
+        "## Year-1 Value Hypothesis",
+        "| Scenario | ROI | Impact (AED) | Impact (USD) | Payback |",
+        "|---|---:|---:|---:|---:|",
+        ...scenarios.map((s) => `| ${s.name} | ${s.mult.toFixed(1)}x | ${fmtM(s.aed, "AED")} | ${fmtM(s.usd, "USD")} | ${s.payback} mo |`),
+        "",
+        "## Top 5 Discovery Questions",
+        ...pb.discovery.map((q, i) => `${i + 1}. ${q}`),
+        "",
+        "## Objection Handling",
+        ...pb.objections.map(([o, r]) => `- **${o}** -> ${r}`),
+      ].join("\n");
+    }
+
+    document.getElementById("generateBtn").addEventListener("click", renderBrief);
+    ["accountInput", "personaSelect", "motionSelect", "dealInput", "signalsInput"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", renderBrief);
+    });
+    document.getElementById("copyMdBtn").addEventListener("click", () => {
+      navigator.clipboard.writeText(window.__briefMd || "");
+      const t = document.getElementById("toast");
+      t.style.display = "block";
+      setTimeout(() => (t.style.display = "none"), 2200);
+    });
+
+    loadPreset("omnichannel_retail");
+  </script>
+</body>
+</html>
